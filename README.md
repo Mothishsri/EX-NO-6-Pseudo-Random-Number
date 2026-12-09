@@ -11,7 +11,32 @@ Pass the value for number of iterations and print the numbers.
 End the program.
 
 # PROGRAM:
+***
+#include <stdio.h> #include <stdlib.h> #include <time.h>
+
+int main() { int n, i;
+
+// Initialize random number generator
+srand(time(0));
+
+// Get number of random numbers
+printf("Enter the number of random numbers: ");
+scanf("%d", &n);
+
+// Generate random numbers
+printf("Random numbers are:\n");
+
+for (i = 0; i < n; i++) {
+    printf("%d\n", rand());
+}
+
+return 0;
+}
+***
 
 # OUTPUT:
+<img width="436" height="263" alt="Screenshot 2026-12-09 092700" src="https://github.com/user-attachments/assets/594f94d2-a3b3-4415-80f3-e57a8f5014f5" />
+
 
 # RESULT:
+This program is executed successfully.
